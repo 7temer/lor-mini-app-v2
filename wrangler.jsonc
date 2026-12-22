@@ -1,0 +1,13 @@
+{
+  "name": "lor-mini-app-v2",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-22",
+  "workers_dev": true,
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lor-mini-db"
+    }
+  ]
+}
