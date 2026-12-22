@@ -3,5 +3,17 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-22",
   "workers_dev": true,
-  "keep_vars": true
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "9b9540e0-d8ed-4c03-9545-142c238fc0a6"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "FILES",
+      "id": "54b99bf09a674253b044e1fc0ddea6d7"
+    }
+  ]
 }
